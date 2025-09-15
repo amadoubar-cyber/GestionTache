@@ -1,0 +1,5 @@
+module.exports = {
+  PORT: process.env.PORT || 5000,
+  JWT_SECRET: process.env.JWT_SECRET || 'your_super_secret_jwt_key_change_this_in_production',
+  NODE_ENV: process.env.NODE_ENV || 'development'
+};

@@ -1,0 +1,20 @@
+{
+  "name": "task-manager-fullstack",
+  "version": "1.0.0",
+  "description": "Application complète de gestion de tâches avec React frontend et Node.js backend",
+  "scripts": {
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "npm run dev",
+    "backend:start": "cd backend && npm start",
+    "frontend:build": "npm run build",
+    "install:all": "npm install && cd backend && npm install",
+    "test": "npm run test"
+  },
+  "keywords": ["react", "nodejs", "express", "tasks", "fullstack"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
